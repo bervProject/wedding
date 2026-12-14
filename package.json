@@ -1,0 +1,16 @@
+{
+  "name": "wedding-monorepo",
+  "private": true,
+  "packageManager": "yarn@4.1.1",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces foreach -A run build",
+    "test": "yarn workspaces foreach -A run test",
+    "build:web": "yarn workspace @wedding/web build",
+    "build:api": "yarn workspace @wedding/api build",
+    "test:web": "yarn workspace @wedding/web test",
+    "test:api": "yarn workspace @wedding/api test"
+  }
+}
