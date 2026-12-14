@@ -1,0 +1,510 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the `chore/monorepo` branch in `wedding` and confirm the working tree is clean": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414184
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212423972
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212443822
+      }
+    ],
+    "1.2 Clone InvitationAPI to a temporary folder and rewrite its paths with `git filter-repo`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414285
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212449278
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213660449
+      }
+    ],
+    "2.1 Move web files into `apps/web` with `git mv` and commit": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414370
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212451952
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213660775
+      }
+    ],
+    "3.1 Add the filtered clone as a remote, fetch it, and merge with `--allow-unrelated-histories`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414458
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213665388
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213809509
+      }
+    ],
+    "3.2 Remove duplicated root-level files that arrived under `apps/api`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414552
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213817057
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213923714
+      }
+    ],
+    "4.1 Create the root `package.json` and `.yarnrc.yml`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414667
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213929879
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214041597
+      }
+    ],
+    "4.2 Update the workspace manifests": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414759
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213931785
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214041983
+      }
+    ],
+    "4.3 Generate the Yarn 4 lockfile and verify installation": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414842
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214047068
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214671532
+      }
+    ],
+    "5.1 Verify the web app": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212414930
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214677962
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214861440
+      }
+    ],
+    "5.2 Verify the API": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415053
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214680652
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214861723
+      }
+    ],
+    "5.3 Verify the infra package": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415127
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214682711
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214862269
+      }
+    ],
+    "6.1 Move the Dockerfile to `apps/api/Dockerfile` and rewrite it for the workspace": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415207
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214685135
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214862807
+      }
+    ],
+    "6.2 Add the root `.dockerignore`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415287
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214686893
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214863273
+      }
+    ],
+    "6.3 Build and inspect the image": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415377
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214868954
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797215921376
+      }
+    ],
+    "7. Checkpoint: local build, test, and image checks pass": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415459
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797215929576
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218259435
+      }
+    ],
+    "8.1 Create `web.yml` from the wedding `node.yml`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415540
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218264791
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218325151
+      }
+    ],
+    "8.2 Create `api.yml` from the InvitationAPI `test.yml`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415617
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218267484
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218325950
+      }
+    ],
+    "8.3 Create `deploy.yml` from the InvitationAPI `deploy.yml`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415693
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218269902
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218324608
+      }
+    ],
+    "8.4 Delete the old `node.yml` and run `actionlint` on all three workflows": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415768
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218413299
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218482272
+      }
+    ],
+    "9.1 Rewrite `.github/dependabot.yml`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415841
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218272093
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218326525
+      }
+    ],
+    "9.2 Merge the root `.gitignore`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415921
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218274244
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218324335
+      }
+    ],
+    "9.3 Write the root `README.md`": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212415995
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218331966
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218408625
+      }
+    ],
+    "10.1 Check history preservation": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212416075
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218487612
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218660336
+      }
+    ],
+    "10.2 Check secrets": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212416166
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218489759
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218660418
+      }
+    ],
+    "10.3 Run the clean-checkout verification": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212416234
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218492331
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218660707
+      }
+    ],
+    "11. Final checkpoint: open the pull request": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797212416320
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218667641
+      },
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218782315
+      }
+    ],
+    "1. Prepare the branch and the InvitationAPI history": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213660560
+      }
+    ],
+    "2. Relocate the web app": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213660846
+      }
+    ],
+    "3. Import the API history and clean up": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797213923808
+      }
+    ],
+    "4. Configure Yarn 4 workspaces": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214671659
+      }
+    ],
+    "5. Verify application behavior in the new layout": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797214862342
+      }
+    ],
+    "6. Docker packaging": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797215921494
+      }
+    ],
+    "9. Dependabot, ignore rules, and documentation": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218408751
+      }
+    ],
+    "8. CI and deployment workflows": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218482324
+      }
+    ],
+    "10. Final verification": [
+      {
+        "executionId": "b8bfd7e7-b293-4b1f-8702-86bb2adb1334",
+        "chatSessionId": "sess_252b65db-315b-43a4-9ff7-bebd959b63a0",
+        "timestamp": 1797218660755
+      }
+    ]
+  }
+}
