@@ -1,0 +1,8 @@
+**/node_modules
+.git
+**/.env
+**/dist
+apps/web/build
+infra
+.yarn/cache
+.kiro
