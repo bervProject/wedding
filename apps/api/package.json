@@ -5,7 +5,7 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "nodemon src/index.ts",
-    "test": "jest",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest",
     "import": "node dist/name-loader-program.js",
     "import:dev": "nodemon src/name-loader-program.ts"
   },
@@ -19,6 +19,7 @@
     "winston": "^3.19.0"
   },
   "devDependencies": {
+    "@babel/core": "^8.1.5",
     "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^8.1.5",
     "@types/babel__preset-env": "^7",

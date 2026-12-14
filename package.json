@@ -12,5 +12,8 @@
     "build:api": "yarn workspace @wedding/api build",
     "test:web": "yarn workspace @wedding/web test",
     "test:api": "yarn workspace @wedding/api test"
+  },
+  "resolutions": {
+    "@babel/core": "^8.1.5"
   }
 }
