@@ -5,7 +5,7 @@ WORKDIR /app
 COPY package.json yarn.lock .yarnrc.yml ./
 COPY apps/api/package.json apps/api/
 COPY apps/web/package.json apps/web/
-RUN apk add --no-cache git && corepack enable \
+RUN corepack enable \
  && yarn workspaces focus @wedding/api
 COPY apps/api apps/api
 RUN yarn workspace @wedding/api build
