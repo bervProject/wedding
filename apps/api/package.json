@@ -1,6 +1,6 @@
 {
-  "name": "invitation-api",
-  "packageManager": "yarn@4.1.1",
+  "name": "@wedding/api",
+  "private": true,
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
