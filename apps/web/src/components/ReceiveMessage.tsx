@@ -3,7 +3,7 @@ import { getMessages } from "../services/weddings";
 
 export default function ReceiveMessage() {
     const [result, setResult] = useState<any[]>([]);
-    const intervalRef: { current: NodeJS.Timeout | null } = useRef(null);
+    const intervalRef: { current: ReturnType<typeof setInterval> | null } = useRef(null);
 
 
     useEffect(() => {
@@ -19,7 +19,7 @@ export default function ReceiveMessage() {
         }, 30000);
 
         return () => {
-            clearInterval(intervalRef.current as NodeJS.Timeout);
+            clearInterval(intervalRef.current as ReturnType<typeof setInterval>);
         }
 
     }, [])

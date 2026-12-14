@@ -1,0 +1,353 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Update `apps/web/package.json`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221062905
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221070451
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221235628
+      }
+    ],
+    "1.2 Run `yarn install` from the repository root and commit the regenerated `yarn.lock`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063053
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221240797
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221640839
+      }
+    ],
+    "2.1 Create `apps/web/vite.config.ts` with the React plugin, port 3000, `build.outDir` set to `build`, and Vitest `jsdom`, globals, and setup file": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063149
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221645889
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221679544
+      }
+    ],
+    "2.2 Move `public/index.html` to `apps/web/index.html`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063273
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221647723
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221679878
+      }
+    ],
+    "3.1 Update `apps/web/tsconfig.json` (`target` ES2020, `moduleResolution` bundler, `types` for vite/client, vitest/globals, jest-dom) and add `tsconfig.node.json` if `vite.config.ts` needs it": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063351
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221650138
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221680674
+      }
+    ],
+    "3.2 Add `src/vite-env.d.ts` declaring `VITE_MAP_API_KEY`, and delete `src/react-app-env.d.ts`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063431
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221651738
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221681478
+      }
+    ],
+    "3.3 Update `WeddingMap.tsx` to use `import.meta.env.VITE_MAP_API_KEY ?? ''`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063536
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221653108
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221681974
+      }
+    ],
+    "3.4 Remove `reportWebVitals` from `index.tsx` and delete `src/reportWebVitals.ts`, `src/logo.svg`, and `README.old.md`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063687
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221686153
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221777939
+      }
+    ],
+    "3.5 Update `src/setupTests.ts` to import `@testing-library/jest-dom/vitest`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063815
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221687501
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221779454
+      }
+    ],
+    "4. Checkpoint: type-check and tests": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221063901
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221784830
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221856669
+      }
+    ],
+    "5.1 Remove `apps/web/.env` from the repository (`git rm --cached` and delete) and add `apps/web/.env.example` with `VITE_MAP_API_KEY=`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064020
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221689092
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221778662
+      }
+    ],
+    "5.2 Add `apps/web/.env`, `apps/web/.env.local`, and `apps/web/build` to the root `.gitignore`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064089
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221690621
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221777463
+      }
+    ],
+    "5.3 Update `apps/web/README.md` with the Vite commands, `VITE_MAP_API_KEY` setup, and a note to rotate or referrer-restrict the previously committed key": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064167
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221786403
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221855972
+      }
+    ],
+    "6.1 In `.github/workflows/web.yml`, rename `REACT_APP_MAP_API_KEY` to `VITE_MAP_API_KEY` on the build step; keep the artifact path, trigger paths, and `cname`": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064330
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221691985
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221779991
+      }
+    ],
+    "6.2 Confirm root `build:web`, `test:web`, `build`, and `test` scripts still work without prompts": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064542
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221787803
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221856250
+      }
+    ],
+    "7.1 Run `yarn build:web` with and without `VITE_MAP_API_KEY`; check `apps/web/build` contains `index.html`, hashed assets, `music/`, `manifest.json`, and no `process.env` or `REACT_APP` references": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064655
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221862782
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797222068747
+      }
+    ],
+    "7.2 Run `yarn workspace @wedding/web preview` and manually check sections, music, map, and message services": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064721
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797222070888
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797222177842
+      }
+    ],
+    "8. Final checkpoint": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221064787
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797222181808
+      },
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797222306976
+      }
+    ],
+    "1. Switch dependencies and scripts to Vite": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221640927
+      }
+    ],
+    "2. Add Vite configuration and HTML entry": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221679957
+      }
+    ],
+    "3. Update TypeScript configuration and source": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221779531
+      }
+    ],
+    "5. Secrets, ignore rules, and documentation": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221856070
+      }
+    ],
+    "6. Update CI": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797221856338
+      }
+    ],
+    "7. Verify the production build": [
+      {
+        "executionId": "72de8ff7-4459-4786-8b96-1d9d9af96f27",
+        "chatSessionId": "sess_645edcbb-73c8-43ec-b353-ed0b91455243",
+        "timestamp": 1797222177925
+      }
+    ]
+  }
+}

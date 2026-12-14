@@ -5,7 +5,11 @@ import dotenv from 'dotenv';
 import logger from '../logger';
 import { IName, nameSchema } from '../models/name';
 
-dotenv.config();
+if (process.env.ENV !== 'production')
+{
+    dotenv.config();
+}
+
 
 async function loadData(connection: mongoose.Connection) {
     const readSample = fs.readFileSync(process.env.IMPORT_FILE ?? 'sample.csv');

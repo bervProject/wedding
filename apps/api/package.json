@@ -10,28 +10,28 @@
     "import:dev": "nodemon src/name-loader-program.ts"
   },
   "dependencies": {
-    "body-parser": "^2.3.0",
-    "csv-parse": "^7.0.2",
-    "dotenv": "^17.4.2",
-    "express": "^5.2.0",
-    "express-rate-limit": "^8.6.1",
-    "mongoose": "^9.9.1",
+    "body-parser": "^2.4.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "mongoose": "^9.13.4",
     "winston": "^3.19.0"
   },
   "devDependencies": {
-    "@babel/preset-env": "^8.0.2",
-    "@babel/preset-typescript": "^7.28.5",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.5",
     "@types/babel__preset-env": "^7",
-    "@types/body-parser": "^1",
+    "@types/body-parser": "^2.2.0",
     "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.1.2",
+    "@types/node": "^26.6.12",
     "@types/supertest": "^7.2.1",
-    "jest": "^30.4.2",
+    "jest": "^30.5.2",
     "nodemon": "^3.1.14",
-    "supertest": "^7.2.2",
-    "ts-jest": "^29.4.9",
+    "supertest": "^7.3.2",
+    "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   }
 }
